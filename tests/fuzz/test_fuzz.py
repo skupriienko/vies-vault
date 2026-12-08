@@ -6,8 +6,8 @@ import json
 import random
 from pathlib import Path
 
-from vies_audit_vault import validate_eu_vat, verify_worm_chain
-from vies_audit_vault.mcp_server import MAX_FRAME_BYTES, handle_request
+from vies_vault import validate_eu_vat, verify_worm_chain
+from vies_vault.mcp_server import MAX_FRAME_BYTES, handle_request
 
 
 def test_fuzz_random_vat_inputs_never_crash() -> None:

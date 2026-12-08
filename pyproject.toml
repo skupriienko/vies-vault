@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "vies-audit-vault"
-version = "0.1.0"
-description = "EU Cross-Border VAT Zero-Rating VIES Consultation Receipt Verifier, Fuzzy Trader-Address Matcher, and Hash-Chained WORM Audit Vault"
+name = "vies-vault"
+version = "0.1.1"
+description = "Stop VAT audit clawbacks on zero-rated EU B2B invoices: deterministic VIES receipt verification, fuzzy trader-address matching, and tamper-evident WORM audit vault."
 readme = "README.md"
 authors = [
   { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -36,14 +36,19 @@ classifiers = [
 dependencies = []
 
 [project.scripts]
-vies-audit-vault = "vies_audit_vault.cli:main"
-vies-audit-vault-mcp = "vies_audit_vault.mcp_server:main"
+vies-vault = "vies_vault.cli:main"
+vies-vault-mcp = "vies_vault.mcp_server:main"
+
+[project.urls]
+Homepage = "https://skupriienko.github.io/"
+Repository = "https://github.com/skupriienko/vies-vault"
+Issues = "https://github.com/skupriienko/vies-vault/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-vies_audit_vault = ["py.typed"]
+vies_vault = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

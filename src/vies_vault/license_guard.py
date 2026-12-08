@@ -1,4 +1,4 @@
-"""Open-core dual-contour license guard for vies-audit-vault."""
+"""Open-core dual-contour license guard for vies-vault."""
 
 from __future__ import annotations
 

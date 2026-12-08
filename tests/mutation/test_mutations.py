@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from vies_audit_vault import (
+from vies_vault import (
     ViesReceipt,
     append_worm_entry,
     match_trader_address,

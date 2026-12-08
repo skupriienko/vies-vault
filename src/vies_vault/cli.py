@@ -1,4 +1,4 @@
-"""CLI entrypoint for vies-audit-vault."""
+"""CLI entrypoint for vies-vault."""
 
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ from .models import ViesReceipt
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="vies-audit-vault",
+        prog="vies-vault",
         description="EU VAT Zero-Rating VIES Verifier & WORM Audit Vault",
     )
     sub = parser.add_subparsers(dest="command", required=True)

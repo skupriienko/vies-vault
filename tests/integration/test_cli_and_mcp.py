@@ -6,8 +6,8 @@ import io
 import json
 from pathlib import Path
 
-from vies_audit_vault.cli import main as cli_main
-from vies_audit_vault.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from vies_vault.cli import main as cli_main
+from vies_vault.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 
 
 def test_integration_cli_end_to_end(tmp_path: Path) -> None:

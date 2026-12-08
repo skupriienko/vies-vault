@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from vies_audit_vault import (
+from vies_vault import (
     ViesReceipt,
     append_worm_entry,
     check_license,

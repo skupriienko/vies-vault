@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from vies_audit_vault import (
+from vies_vault import (
     EU_VAT_PATTERNS,
     append_worm_entry,
     match_trader_address,
