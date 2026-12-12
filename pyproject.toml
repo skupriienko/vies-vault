@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "vies-vault"
-version = "0.1.1"
+version = "0.1.2"
 description = "Stop VAT audit clawbacks on zero-rated EU B2B invoices: deterministic VIES receipt verification, fuzzy trader-address matching, and tamper-evident WORM audit vault."
 readme = "README.md"
 authors = [
